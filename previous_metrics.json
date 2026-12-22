@@ -1,0 +1,71 @@
+{
+  "training_pairs": 400,
+  "practice_pairs": 40,
+  "predicted_instances": 2789,
+  "predicted_labels": {
+    "no_damage": 2216,
+    "destroyed": 76,
+    "unknown": 60,
+    "minor": 204,
+    "major": 233
+  },
+  "footprint_pixel_IoU": 0.5849977014431512,
+  "damage_pixel_F1": {
+    "no_damage": 0.7143144194880198,
+    "minor": 0.14533265874019732,
+    "major": 0.011234826781653327,
+    "destroyed": 0.4857254595228784
+  },
+  "damage_macro_F1": 0.3391518411331872,
+  "confusion_matrix_rows_true_columns_predicted": [
+    [
+      35859839,
+      1264964,
+      53391,
+      412891,
+      19917,
+      16816
+    ],
+    [
+      674340,
+      2996804,
+      134639,
+      196043,
+      11243,
+      41841
+    ],
+    [
+      43042,
+      61430,
+      27576,
+      2892,
+      184,
+      8417
+    ],
+    [
+      21011,
+      10476,
+      18623,
+      3804,
+      753,
+      5000
+    ],
+    [
+      14093,
+      2130,
+      1718,
+      1883,
+      25461,
+      1994
+    ]
+  ],
+  "order": [
+    "background",
+    "no_damage",
+    "minor",
+    "major",
+    "destroyed",
+    "unknown"
+  ],
+  "notes": "Four-class pixel F1 includes missed footprints and false positives. Unknown reference pixels excluded. Unknown predictions count as misses for classified pixels."
+}

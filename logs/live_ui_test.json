@@ -1,0 +1,81 @@
+{
+  "models": [
+    "Mask2Former segmentation",
+    "U-Net damage features",
+    "Damage aggregation",
+    "Roof classifier",
+    "Damage classifier (hist)",
+    "Damage classifier (forest)",
+    "Damage classifier (specialist)",
+    "Damage classifier (localized)",
+    "Damage classifier (neutral)",
+    "Disaster type classifier"
+  ],
+  "buildings": 96,
+  "counts": {
+    "minor": 32,
+    "unknown": 14,
+    "no_damage": 48,
+    "destroyed": 2
+  },
+  "disaster": {
+    "disaster_type": "wind",
+    "disaster_type_confidence": "low",
+    "disaster_type_score": 0.5107,
+    "disaster_source": "local_cit_classifier",
+    "disaster_alternatives": [
+      {
+        "label": "wind",
+        "score": 0.5107
+      },
+      {
+        "label": "fire",
+        "score": 0.2681
+      },
+      {
+        "label": "flooding",
+        "score": 0.1407
+      }
+    ],
+    "disaster_evidence": "CIT-trained paired-image classifier prediction; scores are uncalibrated. Review the satellite imagery."
+  },
+  "answers": [
+    {
+      "question": "What kind of disaster is visible?",
+      "result": {
+        "id": "04a1ce9d-f328-4f15-8635-56ab464565e4",
+        "answer": "wind",
+        "region": [
+          0,
+          0,
+          1024,
+          1024
+        ]
+      },
+      "source": "local_rules"
+    },
+    {
+      "question": "How many buildings have major damage?",
+      "result": {
+        "id": "e87c8293-5106-45c5-8b88-b1aef81e81a7",
+        "answer": 0,
+        "region": [
+          0,
+          0,
+          1024,
+          1024
+        ]
+      },
+      "source": "local_rules"
+    },
+    {
+      "question": "Which quadrant has the most damaged buildings?",
+      "result": {
+        "id": "f5578cc2-071f-421f-98ee-be00f47f4f70",
+        "answer": "cannot be determined",
+        "region": null
+      },
+      "source": "local_rules"
+    }
+  ]
+}

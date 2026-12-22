@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [{
+    "name": "DisasterLens",
+    "type": "node",
+    "request": "launch",
+    "program": "${workspaceFolder}/server.mjs",
+    "cwd": "${workspaceFolder}",
+    "console": "internalConsole",
+    "serverReadyAction": {
+      "pattern": "DisasterLens ready at (http://127[.]0[.]0[.]1:8787)",
+      "uriFormat": "%s",
+      "action": "openExternally"
+    }
+  }]
+}

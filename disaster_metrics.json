@@ -1,0 +1,131 @@
+{
+  "train_pairs": 400,
+  "practice_pairs": 40,
+  "classes": [
+    "earthquake",
+    "fire",
+    "flooding",
+    "tsunami",
+    "volcano",
+    "wind"
+  ],
+  "training_class_counts": {
+    "volcano": 18,
+    "flooding": 109,
+    "wind": 110,
+    "earthquake": 55,
+    "tsunami": 54,
+    "fire": 54
+  },
+  "training_balanced_accuracy_cv": [
+    0.8295454545454546,
+    0.8946969696969699,
+    0.9280303030303031,
+    0.8686868686868688,
+    0.8914141414141414
+  ],
+  "practice_accuracy": 0.95,
+  "practice_balanced_accuracy": 0.9333333333333332,
+  "practice_confusion_matrix": [
+    [
+      5,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ]
+  ],
+  "practice_per_class": {
+    "earthquake": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "fire": {
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1-score": 0.75,
+      "support": 5.0
+    },
+    "flooding": {
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "f1-score": 0.9523809523809523,
+      "support": 10.0
+    },
+    "tsunami": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1-score": 0.9090909090909091,
+      "support": 5.0
+    },
+    "volcano": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5.0
+    },
+    "wind": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "accuracy": 0.95,
+    "macro avg": {
+      "precision": 0.9570707070707071,
+      "recall": 0.9333333333333332,
+      "f1-score": 0.9352453102453103,
+      "support": 40.0
+    },
+    "weighted avg": {
+      "precision": 0.9564393939393939,
+      "recall": 0.95,
+      "f1-score": 0.9454816017316018,
+      "support": 40.0
+    }
+  },
+  "notes": "Practice pairs are disjoint from training pairs but share disaster events. Accuracy is not an unseen-event generalization estimate. No practice reference labels were used as input features or training targets."
+}

@@ -1,0 +1,42 @@
+loaded 50
+loaded 60
+loaded 71
+loaded 89
+loaded 97
+loaded 97
+loaded 111
+loaded 112
+loaded 123
+loaded 144
+loaded 159
+loaded 171
+loaded 182
+loaded 195
+loaded 215
+loaded 228
+loaded 244
+loaded 255
+loaded 268
+loaded 283
+loaded 299
+loaded 315
+loaded 331
+loaded 345
+loaded 354
+loaded 363
+loaded 377
+loaded 394
+loaded 400
+class pixels tensor([12302335,  1828097,   207132,   265858,   131217])
+epoch 1 loss 1.3751 elapsed 200
+epoch 2 loss 1.2642 elapsed 217
+epoch 3 loss 1.2312 elapsed 235
+epoch 4 loss 1.2187 elapsed 255
+epoch 5 loss 1.2027 elapsed 275
+epoch 6 loss 1.187 elapsed 294
+epoch 7 loss 1.2003 elapsed 313
+epoch 8 loss 1.1607 elapsed 332
+epoch 9 loss 1.143 elapsed 352
+epoch 10 loss 1.1346 elapsed 373
+epoch 11 loss 1.1113 elapsed 397
+epoch 12 loss 1.1044 elapsed 418

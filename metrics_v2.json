@@ -1,0 +1,71 @@
+{
+  "training_pairs": 400,
+  "practice_pairs": 40,
+  "predicted_instances": 2978,
+  "predicted_labels": {
+    "no_damage": 2540,
+    "destroyed": 85,
+    "unknown": 6,
+    "minor": 246,
+    "major": 101
+  },
+  "footprint_pixel_IoU": 0.6654524336949554,
+  "damage_pixel_F1": {
+    "no_damage": 0.7674676425470309,
+    "minor": 0.20568746479122302,
+    "major": 0.2831264318823592,
+    "destroyed": 0.49400649542367875
+  },
+  "damage_macro_F1": 0.43757200866107293,
+  "confusion_matrix_rows_true_columns_predicted": [
+    [
+      36670869,
+      874620,
+      40094,
+      20416,
+      15438,
+      3135
+    ],
+    [
+      728501,
+      3108625,
+      161564,
+      34539,
+      12398,
+      12101
+    ],
+    [
+      43838,
+      47250,
+      40711,
+      11411,
+      525,
+      0
+    ],
+    [
+      19836,
+      9791,
+      7829,
+      21256,
+      745,
+      278
+    ],
+    [
+      14614,
+      2979,
+      1920,
+      2795,
+      25098,
+      0
+    ]
+  ],
+  "order": [
+    "background",
+    "no_damage",
+    "minor",
+    "major",
+    "destroyed",
+    "unknown"
+  ],
+  "notes": "Pooled four-class pixel F1 includes missed footprints and false positives. Unknown reference pixels excluded. Unknown predictions count as misses. The practice set guided development and is not a blind test."
+}
